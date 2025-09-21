@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WordlePrototip", "WordlePrototip\WordlePrototip.csproj", "{B483029E-7811-464A-BEB5-7DE533371CD9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B483029E-7811-464A-BEB5-7DE533371CD9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B483029E-7811-464A-BEB5-7DE533371CD9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B483029E-7811-464A-BEB5-7DE533371CD9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B483029E-7811-464A-BEB5-7DE533371CD9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A84FD2E8-01D7-4610-8CB6-FECDA050DBB9}
+	EndGlobalSection
+EndGlobal
